@@ -9,15 +9,15 @@ SP.EX method implemented in Python
 python -m venv .venv
 ```
 2. Activate the virtual environment:
-For Linux/Mac:
+- For Linux/Mac:
 ```
 source .venv/bin/activate
 ```
-For Windows CMD:
+- For Windows CMD:
 ```
 .venv\Scripts\activate.bat
 ```
-For Windows PowerShell:
+- For Windows PowerShell:
 ```
 .venv\Scripts\Activate.ps1
 ```
